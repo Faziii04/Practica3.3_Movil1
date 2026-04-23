@@ -13,7 +13,6 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.google.gson.Gson
 
 class DashActivity : AppCompatActivity() {
 
@@ -62,8 +61,10 @@ class DashActivity : AppCompatActivity() {
             Tarea("Preparar informe", "Agregar resumen para la junta")
         )
 
-        val tareasJson = Gson().toJson(tareas)
+        val tareasJson = Tarea.listToJson(tareas)
+        val tareasDesdeJson = Tarea.listFromJson(tareasJson)
         Log.d("DashActivity", "Tareas JSON: $tareasJson")
+        Log.d("DashActivity", "Tareas restauradas: ${tareasDesdeJson.size}")
 
         adapter = TareaAdapter(tareas) { view, position ->
             val clipData = ClipData.newPlainText("task_position", position.toString())
@@ -123,4 +124,3 @@ class DashActivity : AppCompatActivity() {
         }
     }
 }
-
