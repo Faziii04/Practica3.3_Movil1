@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Practica3.1</string>
+    <string name="desc_foto_cliente">Foto de perfil del cliente</string>
+    <string name="desc_basurero">Basurero para eliminar tarea</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_usuario">Usuario</string>
+    <string name="hint_password">Password</string>
+    <string name="ayuda_password">La contrasena debe tener mas de 5 caracteres e incluir al menos un numero.</string>
+    <string name="registrar">Registrar</string>
+    <string name="iniciar_sesion">Iniciar sesion</string>
+    <string name="error_credenciales">Credenciales incorrectas</string>
+    <string name="titulo_confirmacion">Confirmacion</string>
+    <string name="mensaje_cancelar_login">Desea cancelar el inicio de sesion?</string>
+    <string name="si">Si</string>
+    <string name="no">No</string>
+    <string name="no_hay_mas_tareas">No hay mas tareas por mostrar</string>
+    <string name="tarea_eliminada">Tarea eliminada</string>
+    <string name="completada">Completada</string>
+    <string name="toast_cliente_datos">Cliente: %1$s - Usuario: %2$s</string>
+</resources>
